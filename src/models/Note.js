@@ -1,6 +1,4 @@
 import mongoose from 'mongoose';
-
-
 /*
     1. Create a schema
     2.Create based off of that schema
@@ -20,6 +18,6 @@ const noteSchema = new mongoose.Schema(
     { timeStamps : true }
 ); 
     
-const note = mongoose.model('Note', noteSchema);
+const Note = mongoose.model('Note', noteSchema);
 
-export default note ;
+export default Note ;
